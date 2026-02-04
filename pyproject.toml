@@ -1,0 +1,44 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "filetree-cli"
+version = "0.1.0"
+description = "Generate ASCII or Markdown directory trees with smart filtering"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.8"
+authors = [
+    { name = "Marcus", email = "marcus.builds.things@gmail.com" }
+]
+keywords = ["directory", "tree", "cli", "file", "structure", "ascii", "markdown"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Utilities",
+    "Topic :: Software Development :: Documentation",
+]
+dependencies = [
+    "click>=8.0.0",
+]
+
+[project.scripts]
+filetree = "filetree.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/marcusbuildsthings-droid/filetree"
+Repository = "https://github.com/marcusbuildsthings-droid/filetree"
+Issues = "https://github.com/marcusbuildsthings-droid/filetree/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["filetree"]
